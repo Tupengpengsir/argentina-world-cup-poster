@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="阿根廷国家队 2026 世界杯中文宣传海报：国家简介、近五届世界杯战绩与核心球员。" />
+  <title>蓝白热血｜阿根廷 2026 世界杯</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;0,900;1,800&family=Noto+Sans+SC:wght@400;500;600;700;800;900&display=swap');
+
+    :root {
+      --midnight: oklch(0.13 0.045 250);
+      --deep: oklch(0.19 0.055 250);
+      --sky: oklch(0.78 0.115 230);
+      --ice: oklch(0.965 0.012 230);
+      --gold: oklch(0.8 0.15 82);
+      --red: oklch(0.58 0.2 25);
+      --ink-soft: oklch(0.82 0.025 230);
+      --line: oklch(0.72 0.07 230 / .34);
+      --display: 'Barlow Condensed', 'Noto Sans SC', sans-serif;
+      --body: 'Noto Sans SC', sans-serif;
+      --z-nav: 10;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; background: var(--midnight); }
+    body { margin: 0; min-width: 1080px; background: var(--midnight); color: var(--ice); font-family: var(--body); overflow-x: hidden; }
+    a { color: inherit; text-decoration: none; }
+    button { font: inherit; }
+    ::selection { background: var(--gold); color: var(--midnight); }
+
+    .grain { position: fixed; inset: 0; pointer-events: none; opacity: .075; z-index: 20; background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.55'/%3E%3C/svg%3E"); }
+    .rail { position: fixed; inset: 0 auto 0 30px; width: 172px; z-index: var(--z-nav); display: flex; align-items: center; pointer-events: none; }
+    .rail::before { content: ''; position: absolute; left: 19px; top: 0; bottom: 0; width: 1px; background: linear-gradient(var(--gold), oklch(0.7 0.05 230 / .18) 34%, transparent 80%); }
+    .rail__sun { position: absolute; top: 42px; left: 4px; color: var(--gold); font-size: 28px; line-height: 1; text-shadow: 0 0 20px oklch(0.8 0.15 82 / .55); }
+    .rail__links { display: grid; gap: 16px; pointer-events: auto; }
+    .rail__links a { position: relative; display: flex; align-items: center; width: 154px; min-height: 28px; padding-left: 34px; color: oklch(.79 .025 230); font-size: 12px; font-weight: 700; letter-spacing: .08em; transition: color .25s ease, transform .25s ease; }
+    .rail__links a::after { content: ''; position: absolute; left: 15px; width: 8px; height: 8px; border-radius: 50%; background: var(--sky); box-shadow: 0 0 0 3px var(--midnight); transition: transform .25s ease, background .25s ease, box-shadow .25s ease; }
+    .rail__links a:hover, .rail__links a:focus-visible, .rail__links a.is-current { color: var(--ice); transform: translateX(5px); outline: none; }
+    .rail__links a:hover::after, .rail__links a:focus-visible::after, .rail__links a.is-current::after { transform: scale(1.55); background: var(--gold); box-shadow: 0 0 0 3px var(--midnight), 0 0 16px oklch(.8 .15 82 / .7); }
+
+    .hero { position: relative; min-height: 100vh; isolation: isolate; overflow: hidden; display: grid; grid-template-columns: minmax(570px, .88fr) minmax(550px, 1.12fr); align-items: stretch; padding: 60px 8vw 60px 12vw; }
+    .hero::before { content: ''; position: absolute; inset: 0; z-index: -3; background: linear-gradient(94deg, var(--midnight) 10%, oklch(0.14 0.055 248 / .86) 44%, oklch(0.14 0.055 248 / .28)), url('assets/images/stadium-night.jpg') center / cover; }
+    .hero::after { content: ''; position: absolute; inset: 0; z-index: -2; opacity: .66; background: radial-gradient(circle at 83% 8%, oklch(0.9 .08 230 / .6), transparent 24%), linear-gradient(180deg, transparent 62%, var(--midnight)); }
+    .hero__dots { position: absolute; width: 250px; height: 260px; left: 14vw; top: 17vh; opacity: .6; background-image: radial-gradient(var(--sky) 1.3px, transparent 1.9px); background-size: 13px 13px; mask-image: linear-gradient(120deg, #000 20%, transparent 82%); z-index: -1; animation: drift 7s var(--ease-out) infinite alternate; }
+    .hero__copy { display: flex; flex-direction: column; justify-content: center; padding-top: 80px; position: relative; z-index: 2; }
+    .kicker { display: flex; align-items: center; gap: 13px; color: var(--sky); font-size: 14px; font-weight: 800; letter-spacing: .12em; }
+    .kicker::before { content: ''; width: 48px; height: 3px; background: var(--gold); }
+    h1, h2, h3, p { margin: 0; }
+    h1 { margin: 18px 0 20px; max-width: 700px; font-family: var(--display); font-size: clamp(90px, 10.5vw, 166px); font-weight: 900; line-height: .78; letter-spacing: -.055em; text-wrap: balance; }
+    h1 span { color: var(--sky); }
+    .hero__sub { max-width: 31ch; color: var(--ink-soft); font-size: 17px; font-weight: 500; line-height: 1.85; text-wrap: pretty; }
+    .hero__actions { display: flex; align-items: center; gap: 24px; margin-top: 36px; }
+    .button { display: inline-flex; align-items: center; gap: 18px; min-height: 55px; padding: 0 25px; border: 1px solid var(--gold); color: var(--gold); font-weight: 800; letter-spacing: .05em; transition: color .25s ease, background .25s ease, transform .25s ease; }
+    .button::after { content: '↘'; font-size: 20px; }
+    .button:hover, .button:focus-visible { background: var(--gold); color: var(--midnight); transform: translateY(-3px); outline: none; }
+    .hero__record { display: grid; grid-template-columns: auto auto; gap: 6px 20px; color: var(--ink-soft); font-size: 13px; }
+    .hero__record strong { color: var(--ice); font-family: var(--display); font-size: 30px; line-height: .8; letter-spacing: .03em; }
+    .hero__portrait { position: relative; min-height: 730px; overflow: hidden; }
+    .hero__portrait::before { content: ''; position: absolute; inset: 9% 0 0 8%; z-index: -1; border: 1px solid oklch(0.72 .07 230 / .42); clip-path: polygon(20% 0,100% 0,100% 86%,78% 100%,0 100%,0 17%); }
+    .hero__portrait::after { content: '10'; position: absolute; right: -10px; bottom: -46px; z-index: -1; color: oklch(0.83 .08 230 / .1); font-family: var(--display); font-size: 470px; font-weight: 900; line-height: 1; letter-spacing: -.1em; }
+    .portrait-image { position: absolute; inset: 3% 0 0 4%; width: 100%; height: 100%; object-fit: cover; object-position: center 18%; filter: contrast(1.16) saturate(.92) brightness(.82); mix-blend-mode: screen; transform: translate3d(var(--portrait-x, 0px), var(--portrait-y, 0px), 0) scale(var(--portrait-scale, 1)); transform-origin: 55% 28%; transition: transform .7s var(--ease-out), filter .5s var(--ease-out); will-change: transform, filter; mask-image: linear-gradient(90deg, transparent 0%, #000 20%, #000 80%, transparent 100%), linear-gradient(180deg, #000 75%, transparent 100%); mask-composite: intersect; }
+    .hero__portrait.is-tilting .portrait-image { --portrait-scale: 1.045; filter: contrast(1.2) saturate(1.05) brightness(.92); transition-duration: .16s; }
+    .portrait-shade { position: absolute; inset: 0; background: linear-gradient(90deg, var(--midnight), transparent 28%, transparent 64%, oklch(0.13 .045 250 / .45)), linear-gradient(0deg, var(--midnight), transparent 35%); }
+    .portrait-flare { position: absolute; top: -24%; bottom: -24%; left: -48%; width: 20%; pointer-events: none; mix-blend-mode: screen; opacity: .6; background: linear-gradient(90deg, transparent, oklch(.95 .05 230 / .75), transparent); filter: blur(7px); transform: skewX(-18deg); animation: light-sweep 7.5s var(--ease-out) infinite; }
+    .hero__caption { position: absolute; right: 4%; bottom: 70px; color: var(--ink-soft); font-size: 12px; line-height: 1.6; text-align: right; }
+    .hero__caption b { display: block; color: var(--gold); font-family: var(--display); font-size: 28px; letter-spacing: .08em; }
+
+    main { position: relative; }
+    section { position: relative; padding: 125px 10vw 125px 12vw; overflow: hidden; }
+    .section-title { display: flex; align-items: baseline; justify-content: space-between; gap: 30px; margin-bottom: 52px; }
+    .section-title h2 { font-family: var(--display); font-size: clamp(52px, 6vw, 88px); font-weight: 900; letter-spacing: -.035em; line-height: .9; text-wrap: balance; }
+    .section-title h2 span { color: var(--sky); }
+    .section-title p { max-width: 38ch; color: var(--ink-soft); font-size: 14px; line-height: 1.75; }
+
+    .country { background: linear-gradient(130deg, oklch(.17 .06 245), var(--midnight) 66%); }
+    .country::before { content: ''; position: absolute; width: 520px; height: 520px; right: -190px; top: 50px; border-radius: 50%; border: 1px solid oklch(.75 .09 230 / .14); box-shadow: 0 0 0 70px oklch(.75 .09 230 / .035), 0 0 0 140px oklch(.75 .09 230 / .025); }
+    .country-grid { position: relative; display: grid; grid-template-columns: minmax(370px, .85fr) 1.15fr; gap: clamp(55px, 8vw, 150px); align-items: center; }
+    .country-copy { max-width: 540px; }
+    .country-copy p { color: var(--ink-soft); font-size: 17px; line-height: 2; text-wrap: pretty; }
+    .country-copy p + p { margin-top: 20px; }
+    .quote { margin-top: 30px; padding: 18px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); color: var(--gold); font-weight: 700; letter-spacing: .04em; }
+    .country-facts { display: grid; grid-template-columns: 1fr 1fr; border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
+    .fact { min-height: 143px; padding: 25px 25px 20px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    .fact__label { display: block; color: var(--sky); font-size: 12px; font-weight: 700; letter-spacing: .09em; }
+    .fact strong { display: block; margin-top: 12px; font-family: var(--display); font-size: 38px; letter-spacing: .01em; line-height: .9; }
+    .fact small { display: block; margin-top: 9px; color: var(--ink-soft); font-size: 12px; }
+
+    .history { background: var(--ice); color: var(--midnight); }
+    .history::after { content: '1978 1986 2022'; position: absolute; right: -20px; top: 155px; color: oklch(.18 .055 250 / .055); font-family: var(--display); font-size: 165px; font-weight: 900; letter-spacing: -.06em; white-space: nowrap; }
+    .history .section-title p { color: oklch(.3 .035 250); }
+    .history .section-title h2 span { color: oklch(.55 .14 230); }
+    .timeline { position: relative; display: grid; grid-template-columns: repeat(5, 1fr); gap: 0; border-top: 2px solid var(--midnight); }
+    .tournament { position: relative; min-height: 286px; padding: 28px 22px 25px 0; border-right: 1px solid oklch(.18 .055 250 / .22); }
+    .tournament + .tournament { padding-left: 22px; }
+    .tournament::before { content: ''; position: absolute; top: -8px; left: 0; width: 14px; height: 14px; border-radius: 50%; background: var(--midnight); }
+    .tournament:first-child::before { background: oklch(.56 .14 230); }
+    .tournament.champion::before { width: 18px; height: 18px; top: -10px; background: var(--gold); box-shadow: 0 0 0 4px oklch(.8 .15 82 / .25); }
+    .tournament__year { display: block; color: oklch(.4 .05 250); font-family: var(--display); font-size: 24px; font-weight: 800; letter-spacing: .08em; }
+    .tournament h3 { margin: 30px 0 12px; font-size: 21px; line-height: 1.25; }
+    .tournament p { color: oklch(.35 .035 250); font-size: 13px; line-height: 1.75; }
+    .tournament .place { position: absolute; bottom: 22px; color: oklch(.35 .035 250); font-size: 12px; font-weight: 800; }
+    .tournament.champion { background: var(--midnight); color: var(--ice); padding-left: 24px; }
+    .tournament.champion h3 { color: var(--gold); }
+    .tournament.champion p, .tournament.champion .place, .tournament.champion .tournament__year { color: var(--ink-soft); }
+
+    .squad { background: radial-gradient(circle at 80% 16%, oklch(.32 .1 230 / .42), transparent 28%), var(--midnight); }
+    .squad__intro { max-width: 710px; color: var(--ink-soft); font-size: 17px; line-height: 1.9; margin: -24px 0 55px; }
+    .players { display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; }
+    .player { position: relative; min-height: 470px; overflow: hidden; background: oklch(.16 .05 250); border: 1px solid oklch(.72 .07 230 / .24); transition: border-color .35s var(--ease-out), transform .35s var(--ease-out), box-shadow .35s var(--ease-out); }
+    .player::before { content: attr(data-number); position: absolute; top: 12px; right: 18px; z-index: 2; color: var(--ice); font-family: var(--display); font-size: 42px; font-weight: 900; line-height: 1; letter-spacing: -.04em; text-shadow: 0 2px 12px var(--midnight); }
+    .player:hover { z-index: 1; border-color: var(--gold); transform: translateY(-7px); box-shadow: 0 20px 45px oklch(.03 0 0 / .35); }
+    .player__photo { position: relative; height: 245px; overflow: hidden; background: oklch(.22 .055 245); }
+    .player__photo::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 35%, oklch(.14 .05 250 / .94)); transition: opacity .35s var(--ease-out); }
+    .player__photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 22%; display: block; filter: saturate(.9) contrast(1.08); transition: transform .6s var(--ease-out), filter .4s var(--ease-out); }
+    .player:hover .player__photo img { transform: scale(1.08); filter: saturate(1.12) contrast(1.12); }
+    .player__body { position: relative; padding: 0 26px 27px; margin-top: -30px; z-index: 2; }
+    .player__role { display: inline-block; padding-bottom: 8px; color: var(--gold); border-bottom: 2px solid var(--gold); font-size: 12px; font-weight: 800; letter-spacing: .08em; }
+    .player h3 { margin-top: 18px; font-family: var(--display); font-size: 42px; line-height: .84; letter-spacing: -.02em; }
+    .player h3 small { display: block; margin-top: 10px; color: var(--sky); font-family: var(--body); font-size: 12px; font-weight: 700; letter-spacing: .03em; }
+    .player p { max-width: 31ch; margin-top: 18px; color: var(--ink-soft); font-size: 13px; line-height: 1.75; }
+    .squad-note { margin-top: 26px; color: oklch(.75 .035 230); font-size: 12px; line-height: 1.8; }
+
+    .closing { min-height: 68vh; display: grid; place-items: center; text-align: center; isolation: isolate; background: linear-gradient(0deg, var(--midnight), oklch(.13 .045 250 / .65)), url('assets/images/stadium-night.jpg') center / cover; }
+    .closing::after { content: ''; position: absolute; inset: 0; z-index: -1; background: radial-gradient(circle at 50% 0%, oklch(.84 .09 230 / .35), transparent 42%); }
+    .closing h2 { max-width: 780px; font-family: var(--display); font-size: clamp(65px, 8vw, 132px); font-weight: 900; line-height: .82; letter-spacing: -.045em; text-wrap: balance; }
+    .closing p { margin-top: 24px; color: var(--ink-soft); font-size: 16px; }
+    footer { display: flex; justify-content: space-between; gap: 40px; padding: 28px 10vw 32px 12vw; color: oklch(.72 .03 230); background: oklch(.1 .025 250); font-size: 11px; line-height: 1.8; }
+    footer p { max-width: 70ch; }
+    footer a { color: var(--sky); text-decoration: underline; text-underline-offset: 3px; }
+
+    :root { --ease-out: cubic-bezier(.16, 1, .3, 1); }
+    html.motion-ready [data-reveal] { opacity: 0; transform: translateY(22px); }
+    html.motion-ready [data-reveal].is-inview { animation: rise .8s var(--ease-out) both; animation-delay: var(--delay, 0s); }
+    @keyframes rise { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes drift { to { transform: translate(24px, -14px); opacity: .82; } }
+    @keyframes light-sweep { 0%, 18% { transform: translateX(0) skewX(-18deg); opacity: 0; } 28% { opacity: .65; } 52%, 100% { transform: translateX(850%) skewX(-18deg); opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; } }
+  </style>
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <nav class="rail" aria-label="页面导航">
+    <span class="rail__sun" aria-hidden="true">☀</span>
+    <div class="rail__links">
+      <a href="#home">首页</a>
+      <a href="#country">国家简介</a>
+      <a href="#history">世界杯历史</a>
+      <a href="#squad">核心阵容</a>
+    </div>
+  </nav>
+
+  <header class="hero" id="home">
+    <div class="hero__dots" aria-hidden="true"></div>
+    <div class="hero__copy">
+      <p class="kicker" data-reveal style="--delay:.05s">ARGENTINA NATIONAL TEAM · 2026</p>
+      <h1 data-reveal style="--delay:.14s"><span>蓝白</span><br>热血</h1>
+      <p class="hero__sub" data-reveal style="--delay:.24s">从布宜诺斯艾利斯的街头，到世界杯聚光灯下——阿根廷以技术、传承与永不退场的信念，继续向荣耀出发。</p>
+      <div class="hero__actions" data-reveal style="--delay:.34s">
+        <a class="button" href="#squad">探索阵容</a>
+        <div class="hero__record"><strong>3</strong><span>世界杯冠军<br>1978 · 1986 · 2022</span></div>
+      </div>
+    </div>
+    <div class="hero__portrait" aria-label="阿根廷国家队的莱昂内尔·梅西">
+      <img class="portrait-image" src="assets/images/lionel-messi.jpg" alt="身穿阿根廷国家队球衣的莱昂内尔·梅西" />
+      <div class="portrait-shade" aria-hidden="true"></div>
+      <div class="portrait-flare" aria-hidden="true"></div>
+      <p class="hero__caption"><b>10</b>CAPTAIN · LEGACY · BELIEF</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="country" id="country">
+      <div class="section-title" data-reveal>
+        <h2>国家<span>简介</span></h2>
+        <p>一片辽阔的南美土地，孕育了探戈、马黛茶与把足球当作共同语言的人们。</p>
+      </div>
+      <div class="country-grid">
+        <div class="country-copy" data-reveal style="--delay:.12s">
+          <p>阿根廷位于南美洲南部，首都为布宜诺斯艾利斯。这个国家的足球文化并不止于胜负：它属于社区、街巷、家人和每一次传递之间的想象力。</p>
+          <p>蓝白条纹连接着国家认同与球场记忆。国家队以强烈的技术传统、敏锐的比赛阅读和关键时刻的韧性，成为世界足坛最具辨识度的队伍之一。</p>
+          <div class="quote">“La Albiceleste”——蓝白军团，既是颜色，也是信念。</div>
+        </div>
+        <div class="country-facts" data-reveal style="--delay:.2s">
+          <div class="fact"><span class="fact__label">首都</span><strong>布宜诺斯艾利斯</strong><small>Buenos Aires</small></div>
+          <div class="fact"><span class="fact__label">人口</span><strong>约 4,600 万</strong><small>南美洲主要国家之一</small></div>
+          <div class="fact"><span class="fact__label">足协成立</span><strong>1893</strong><small>阿根廷足球协会 AFA</small></div>
+          <div class="fact"><span class="fact__label">世界杯冠军</span><strong>3 次</strong><small>1978 · 1986 · 2022</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="history" id="history">
+      <div class="section-title" data-reveal>
+        <h2>近五届<span>世界杯</span></h2>
+        <p>每一次抵达都是新的章节：有遗憾、有蜕变，也有捧杯时刻。</p>
+      </div>
+      <div class="timeline" aria-label="阿根廷近五届世界杯成绩">
+        <article class="tournament" data-reveal style="--delay:.04s"><span class="tournament__year">2006 · 德国</span><h3>八强</h3><p>小组赛三胜，以华丽进攻进入淘汰赛；点球大战后止步德国。</p><span class="place">最终排名：第 6</span></article>
+        <article class="tournament" data-reveal style="--delay:.1s"><span class="tournament__year">2010 · 南非</span><h3>八强</h3><p>小组全胜、16 强大胜墨西哥；四分之一决赛遭遇德国。</p><span class="place">最终排名：第 5</span></article>
+        <article class="tournament" data-reveal style="--delay:.16s"><span class="tournament__year">2014 · 巴西</span><h3>亚军</h3><p>一路闯入马拉卡纳决赛，距离冠军仅一步之遥。</p><span class="place">最终排名：第 2</span></article>
+        <article class="tournament" data-reveal style="--delay:.22s"><span class="tournament__year">2018 · 俄罗斯</span><h3>16 强</h3><p>小组赛惊险突围，淘汰赛与法国上演高比分对决。</p><span class="place">最终排名：第 16</span></article>
+        <article class="tournament champion" data-reveal style="--delay:.28s"><span class="tournament__year">2022 · 卡塔尔</span><h3>冠军</h3><p>从首战失利到点球决战夺冠，写下世界杯决赛经典篇章。</p><span class="place">最终排名：第 1</span></article>
+      </div>
+    </section>
+
+    <section class="squad" id="squad">
+      <div class="section-title" data-reveal>
+        <h2>2026 <span>核心阵容</span></h2>
+        <p>以下为 2026 世界杯赛事阶段最具代表性的主力与核心力量。</p>
+      </div>
+      <p class="squad__intro" data-reveal style="--delay:.1s">斯卡洛尼的体系延续了冠军班底的默契：门将的稳定、后场的对抗、中场的传控与前场的创造力，共同让蓝白军团在高强度赛事中保持竞争力。</p>
+      <div class="players">
+        <article class="player" data-number="10" data-reveal>
+          <div class="player__photo"><img loading="lazy" src="assets/images/lionel-messi.jpg" alt="身穿阿根廷国家队球衣的莱昂内尔·梅西" /></div>
+          <div class="player__body"><span class="player__role">队长 · 前锋</span><h3>莱昂内尔·梅西<small>LIONEL MESSI</small></h3><p>连接节奏与最后一传的核心。第六次世界杯之旅中，他依然是球队的精神坐标与关键时刻的创造者。</p></div>
+        </article>
+        <article class="player" data-number="23" data-reveal style="--delay:.06s">
+          <div class="player__photo"><img loading="lazy" src="assets/images/emiliano-martinez.jpg" alt="阿根廷门将埃米利亚诺·马丁内斯" /></div>
+          <div class="player__body"><span class="player__role">门将</span><h3>埃米利亚诺·马丁内斯<small>EMILIANO MARTÍNEZ</small></h3><p>大赛气质出众，用冷静的门线判断和扑救守住防线的最后一道关口。</p></div>
+        </article>
+        <article class="player" data-number="13" data-reveal style="--delay:.12s">
+          <div class="player__photo"><img loading="lazy" src="assets/images/cristian-romero.jpg" alt="阿根廷后卫克里斯蒂安·罗梅罗" /></div>
+          <div class="player__body"><span class="player__role">中卫</span><h3>克里斯蒂安·罗梅罗<small>CRISTIAN ROMERO</small></h3><p>强硬、果断、善于向前压迫，是高位防守中的关键支点。</p></div>
+        </article>
+        <article class="player" data-number="24" data-reveal style="--delay:.18s">
+          <div class="player__photo"><img loading="lazy" src="assets/images/enzo-fernandez.jpg" alt="阿根廷中场恩佐·费尔南德斯" /></div>
+          <div class="player__body"><span class="player__role">中场</span><h3>恩佐·费尔南德斯<small>ENZO FERNÁNDEZ</small></h3><p>在纵深推进与节奏切换中提供能量，把攻守两端连成整体。</p></div>
+        </article>
+        <article class="player" data-number="20" data-reveal style="--delay:.24s">
+          <div class="player__photo"><img loading="lazy" src="assets/images/alexis-mac-allister.jpg" alt="阿根廷中场亚历克西斯·麦卡利斯特" /></div>
+          <div class="player__body"><span class="player__role">中场</span><h3>亚历克西斯·麦卡利斯特<small>ALEXIS MAC ALLISTER</small></h3><p>用跑动、接应和冷静处理球为球队建立中场控制力。</p></div>
+        </article>
+        <article class="player" data-number="9" data-reveal style="--delay:.3s">
+          <div class="player__photo"><img loading="lazy" src="assets/images/julian-alvarez.jpg" alt="阿根廷前锋胡利安·阿尔瓦雷斯" /></div>
+          <div class="player__body"><span class="player__role">前锋</span><h3>胡利安·阿尔瓦雷斯<small>JULIÁN ÁLVAREZ</small></h3><p>覆盖范围极大、冲刺果断，既能压迫防线，也能在禁区完成终结。</p></div>
+        </article>
+      </div>
+      <p class="squad-note">注：阵容描述依据 2026 年世界杯官方名单及赛事阶段公开首发信息整理；比赛阵容会随对手、伤病与教练部署调整。</p>
+    </section>
+
+    <section class="closing" aria-label="结束语">
+      <div data-reveal>
+        <p class="kicker" style="justify-content:center">DEFEND THE CROWN</p>
+        <h2>蓝白不止于颜色<br><span style="color:var(--gold)">更是一种信念</span></h2>
+        <p>2026，继续为每一次传递、每一次奔跑、每一个梦想而战。</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>信息参考：FIFA 2026 世界杯阿根廷队官方名单、FIFA 赛事资料与阿根廷足协公告。近五届成绩截至 2022 年世界杯；2026 核心阵容为赛事阶段公开信息的概括。</p>
+    <p>全部图片已随项目保存在 <code>assets/images/</code>；来源与许可说明见 <a href="assets/images/ATTRIBUTION.md" target="_blank" rel="noopener noreferrer">图片署名文件</a>。</p>
+  </footer>
+  <script>
+    (() => {
+      const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const sections = [...document.querySelectorAll('header[id], main section[id]')];
+      const navLinks = [...document.querySelectorAll('.rail__links a')];
+
+      const setCurrentLink = (id) => {
+        navLinks.forEach((link) => {
+          const current = link.getAttribute('href') === `#${id}`;
+          link.classList.toggle('is-current', current);
+          current ? link.setAttribute('aria-current', 'page') : link.removeAttribute('aria-current');
+        });
+      };
+
+      const sectionObserver = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) setCurrentLink(entry.target.id);
+        });
+      }, { rootMargin: '-42% 0px -48% 0px', threshold: 0 });
+      sections.forEach((section) => sectionObserver.observe(section));
+      setCurrentLink('home');
+
+      if (reducedMotion) return;
+      const portrait = document.querySelector('.hero__portrait');
+      portrait.addEventListener('pointermove', (event) => {
+        if (event.pointerType === 'touch') return;
+        const bounds = portrait.getBoundingClientRect();
+        const x = (event.clientX - bounds.left) / bounds.width - .5;
+        const y = (event.clientY - bounds.top) / bounds.height - .5;
+        portrait.style.setProperty('--portrait-x', `${x * 15}px`);
+        portrait.style.setProperty('--portrait-y', `${y * 12}px`);
+        portrait.classList.add('is-tilting');
+      });
+      portrait.addEventListener('pointerleave', () => {
+        portrait.style.setProperty('--portrait-x', '0px');
+        portrait.style.setProperty('--portrait-y', '0px');
+        portrait.classList.remove('is-tilting');
+      });
+      document.documentElement.classList.add('motion-ready');
+      const revealObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          entry.target.classList.add('is-inview');
+          observer.unobserve(entry.target);
+        });
+      }, { threshold: .16 });
+      document.querySelectorAll('[data-reveal]').forEach((element) => revealObserver.observe(element));
+    })();
+  </script>
+</body>
+</html>

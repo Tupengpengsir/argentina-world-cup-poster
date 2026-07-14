@@ -1,0 +1,12 @@
+# 本地设计评审与工具记录
+.impeccable/
+
+# 编辑器与操作系统文件
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# 临时与日志文件
+tmp/
+*.log
